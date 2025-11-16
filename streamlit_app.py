@@ -41,7 +41,7 @@ def login_page():
     
     with col1:
         st.markdown("""
-        ### 📊 Micro-Plan Lot Summary (MLoS) Data Management Platform
+        ### 📊 Master List of Settlements (MLoS) Data Management Platform
         
         **A comprehensive data governance and synchronization system for immunization campaign management across Nigeria.**
         

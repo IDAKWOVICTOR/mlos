@@ -1,6 +1,6 @@
 # 🗺️ MLoS Data Governance & Synchronization System
 
-A comprehensive data management platform for **Micro-Plan Lot Summary (MLoS)** data used in immunization campaigns across Nigeria.
+A comprehensive data management platform for **Master List of Settlements (MLoS)** data used in immunization campaigns across Nigeria.
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.28+-red.svg)](https://streamlit.io/)
