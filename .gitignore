@@ -120,6 +120,7 @@ dmypy.json
 
 # Streamlit
 .streamlit/
+secrets.toml
 
 # Database files
 *.db

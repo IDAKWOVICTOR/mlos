@@ -18,20 +18,28 @@ class DatabaseManager:
     """Handles database connections and operations"""
     
     def __init__(self):
+        import os
+        
+        # Use environment variables for production deployment
+        db_host = os.getenv('DB_HOST', 'postgresql-204632-0.cloudclusters.net')
+        db_port = int(os.getenv('DB_PORT', '10081'))
+        db_user = os.getenv('DB_USER', 'victor4994')
+        db_password = os.getenv('DB_PASSWORD', 'victor@4994')
+        
         self.master_db_config = {
-            'host': 'postgresql-204632-0.cloudclusters.net',
-            'port': 10081,
-            'database': 'master_mlos',
-            'user': 'victor4994',
-            'password': 'victor@4994'
+            'host': db_host,
+            'port': db_port,
+            'database': os.getenv('MASTER_DB_NAME', 'master_mlos'),
+            'user': db_user,
+            'password': db_password
         }
         
         self.analyst_db_config = {
-            'host': 'postgresql-204632-0.cloudclusters.net',
-            'port': 10081,
-            'database': 'mlos',
-            'user': 'victor4994',
-            'password': 'victor@4994'
+            'host': db_host,
+            'port': db_port,
+            'database': os.getenv('ANALYST_DB_NAME', 'mlos'),
+            'user': db_user,
+            'password': db_password
         }
     
     def get_connection(self, db_type: str = 'analyst'):

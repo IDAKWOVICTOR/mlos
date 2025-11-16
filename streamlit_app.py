@@ -21,7 +21,13 @@ st.set_page_config(
 )
 
 # Initialize session state
-init_session_state()
+try:
+    init_session_state()
+except Exception as e:
+    st.error("⚠️ **Database Connection Error**")
+    st.error("This application requires database connectivity. Please check your connection settings.")
+    st.info("If deploying to Streamlit Cloud, ensure database environment variables are configured.")
+    st.stop()
 
 def login_page():
     """Login page for authentication"""
